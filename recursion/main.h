@@ -13,4 +13,6 @@ int is_prime_number(int n);
 int sqrt_helper(int n, int low, int high);
 int prime_helper(int n, int divisor);
 
+int is_palindrome(char *s);
+int wildcmp(char *s1, char *s2);
 #endif
